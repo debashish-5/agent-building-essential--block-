@@ -1,4 +1,4 @@
-# 🔗 LangChain Essentials Python - Local Model
+# 🔗 LangChain Essentials Python - Local Model 
 
 ## Introduction
 
